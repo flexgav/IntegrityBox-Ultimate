@@ -2,13 +2,25 @@
     {
         "file":  "fg1.json",
         "status":  3,
-        "updated":  "2026-11-28T09:15:29Z",
+        "updated":  "2026-11-29T08:48:50Z",
         "hash":  "4b28c936862c6e3f1df2ea8be4b091cf6eee3bb290e69327cb8e7323423899b9"
     },
     {
         "file":  "fg2.json",
         "status":  3,
-        "updated":  "2026-11-28T09:15:29Z",
+        "updated":  "2026-11-29T08:48:50Z",
+        "hash":  "653d28c0736153ef6f8d5de3b86c0dc2726873ab2263527ed3f00aae3bd4499d"
+    },
+    {
+        "file":  "fg3.json",
+        "status":  3,
+        "updated":  "2026-11-29T08:48:50Z",
+        "hash":  "bcff16eed1b9fcc67fab7f0bdcc099a77d7a58245cf79ca93cc2cfcf58aa973b"
+    },
+    {
+        "file":  "fg4.json",
+        "status":  3,
+        "updated":  "2026-11-29T08:48:50Z",
         "hash":  "c13e4138038ff38a620e784d52e3dcb23f8fdedbdf5e96b9c9ab84e57f55b088"
     }
 ]
