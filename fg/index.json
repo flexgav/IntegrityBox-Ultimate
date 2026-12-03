@@ -2,43 +2,55 @@
     {
         "file":  "fg1.json",
         "status":  3,
-        "updated":  "2026-12-01T22:54:16Z",
+        "updated":  "2026-12-03T08:54:55Z",
         "hash":  "4b28c936862c6e3f1df2ea8be4b091cf6eee3bb290e69327cb8e7323423899b9"
     },
     {
         "file":  "fg2.json",
         "status":  3,
-        "updated":  "2026-12-01T22:54:16Z",
+        "updated":  "2026-12-03T08:54:55Z",
         "hash":  "653d28c0736153ef6f8d5de3b86c0dc2726873ab2263527ed3f00aae3bd4499d"
     },
     {
         "file":  "fg3.json",
         "status":  3,
-        "updated":  "2026-12-01T22:54:16Z",
-        "hash":  "7f76e4f650ee5dbd2ab0df026a3f406745c98ea5ac71e30798fa34e7fbf17cd0"
+        "updated":  "2026-12-03T08:54:55Z",
+        "hash":  "7321302f8bbd0215d391f89c08848698a167511443ac63c57902b2677b7b257d"
     },
     {
         "file":  "fg4.json",
         "status":  3,
-        "updated":  "2026-12-01T22:54:16Z",
-        "hash":  "8345e596b518f7f5705d2aa6d179748c6c3471cccfbdb1a39d83036933d7b1a8"
+        "updated":  "2026-12-03T08:54:55Z",
+        "hash":  "7f76e4f650ee5dbd2ab0df026a3f406745c98ea5ac71e30798fa34e7fbf17cd0"
     },
     {
         "file":  "fg5.json",
         "status":  3,
-        "updated":  "2026-12-01T22:54:16Z",
-        "hash":  "9f2febb4bf3b18860398c2106672706f2a395f52c66a5ef4cc3f79f6e89bb91e"
+        "updated":  "2026-12-03T08:54:55Z",
+        "hash":  "8345e596b518f7f5705d2aa6d179748c6c3471cccfbdb1a39d83036933d7b1a8"
     },
     {
         "file":  "fg6.json",
         "status":  3,
-        "updated":  "2026-12-01T22:54:16Z",
-        "hash":  "bcff16eed1b9fcc67fab7f0bdcc099a77d7a58245cf79ca93cc2cfcf58aa973b"
+        "updated":  "2026-12-03T08:54:55Z",
+        "hash":  "9f2febb4bf3b18860398c2106672706f2a395f52c66a5ef4cc3f79f6e89bb91e"
     },
     {
         "file":  "fg7.json",
         "status":  3,
-        "updated":  "2026-12-01T22:54:16Z",
+        "updated":  "2026-12-03T08:54:55Z",
+        "hash":  "bcff16eed1b9fcc67fab7f0bdcc099a77d7a58245cf79ca93cc2cfcf58aa973b"
+    },
+    {
+        "file":  "fg8.json",
+        "status":  3,
+        "updated":  "2026-12-03T08:54:55Z",
         "hash":  "c13e4138038ff38a620e784d52e3dcb23f8fdedbdf5e96b9c9ab84e57f55b088"
+    },
+    {
+        "file":  "fg9.json",
+        "status":  3,
+        "updated":  "2026-12-03T08:54:55Z",
+        "hash":  "e0c2ce7ad234a4b49b30211e56ecf8d040893ea1d1224c8de38abbc28f2775fa"
     }
 ]
