@@ -2,43 +2,61 @@
     {
         "file":  "fg1.json",
         "status":  3,
-        "updated":  "2026-12-09T06:31:55Z",
-        "hash":  "1c32df3f11d7d60465744f72895fa7f602f1afaa1db97d4766bc32bdad8dcc3f"
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "00661d0a0975788b66bcc42b544966f2a471e32b170bb5c18b908a8c3f7a4aa1"
     },
     {
         "file":  "fg2.json",
         "status":  3,
-        "updated":  "2026-12-09T06:31:55Z",
-        "hash":  "2d7841faa2f9864ffc1c39c441890d857662548dbe01a8f752fc5c53e908a278"
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "1c32df3f11d7d60465744f72895fa7f602f1afaa1db97d4766bc32bdad8dcc3f"
     },
     {
         "file":  "fg3.json",
         "status":  3,
-        "updated":  "2026-12-09T06:31:55Z",
-        "hash":  "4b27893bae79ff33e9acb98d3e2023b56ee0e4ec551261f7f0eb8ee98f6fc8fd"
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "29cdf8f00f0a098bbc2e9e610453e9812ce2d08dec5f2f2ef2acf06356fcdee9"
     },
     {
         "file":  "fg4.json",
         "status":  3,
-        "updated":  "2026-12-09T06:31:55Z",
-        "hash":  "7321302f8bbd0215d391f89c08848698a167511443ac63c57902b2677b7b257d"
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "2d7841faa2f9864ffc1c39c441890d857662548dbe01a8f752fc5c53e908a278"
     },
     {
         "file":  "fg5.json",
         "status":  3,
-        "updated":  "2026-12-09T06:31:55Z",
-        "hash":  "e0c2ce7ad234a4b49b30211e56ecf8d040893ea1d1224c8de38abbc28f2775fa"
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "4b27893bae79ff33e9acb98d3e2023b56ee0e4ec551261f7f0eb8ee98f6fc8fd"
     },
     {
         "file":  "fg6.json",
         "status":  3,
-        "updated":  "2026-12-09T06:31:55Z",
-        "hash":  "e167f85523b9a75fb47601ec105d1f12b2079241f96646a1b6984882bec95412"
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "7321302f8bbd0215d391f89c08848698a167511443ac63c57902b2677b7b257d"
     },
     {
         "file":  "fg7.json",
         "status":  3,
-        "updated":  "2026-12-09T06:31:55Z",
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "bdf7bc9cfa4ea546d87cd86903416ef1bc7c40bd7968d5eee0c0d0be3a479186"
+    },
+    {
+        "file":  "fg8.json",
+        "status":  3,
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "e0c2ce7ad234a4b49b30211e56ecf8d040893ea1d1224c8de38abbc28f2775fa"
+    },
+    {
+        "file":  "fg9.json",
+        "status":  3,
+        "updated":  "2026-12-10T06:43:19Z",
+        "hash":  "e167f85523b9a75fb47601ec105d1f12b2079241f96646a1b6984882bec95412"
+    },
+    {
+        "file":  "fg10.json",
+        "status":  3,
+        "updated":  "2026-12-10T06:43:19Z",
         "hash":  "ee4a693831570f7365f72fbb3afbaa01613ea79cd05b1777a9fc95cb2e811a9c"
     }
 ]
