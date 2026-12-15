@@ -2,49 +2,37 @@
     {
         "file":  "fg1.json",
         "status":  3,
-        "updated":  "2026-12-14T05:06:52Z",
+        "updated":  "2026-12-15T03:55:31Z",
         "hash":  "00661d0a0975788b66bcc42b544966f2a471e32b170bb5c18b908a8c3f7a4aa1"
     },
     {
         "file":  "fg2.json",
         "status":  3,
-        "updated":  "2026-12-14T05:06:52Z",
+        "updated":  "2026-12-15T03:55:31Z",
         "hash":  "066545c03c3aa56b14dd249aa7f53d05335c35d0f9762798bfa61b8b69314ac3"
     },
     {
         "file":  "fg3.json",
         "status":  3,
-        "updated":  "2026-12-14T05:06:52Z",
+        "updated":  "2026-12-15T03:55:31Z",
         "hash":  "29cdf8f00f0a098bbc2e9e610453e9812ce2d08dec5f2f2ef2acf06356fcdee9"
     },
     {
         "file":  "fg4.json",
         "status":  3,
-        "updated":  "2026-12-14T05:06:52Z",
-        "hash":  "4b27893bae79ff33e9acb98d3e2023b56ee0e4ec551261f7f0eb8ee98f6fc8fd"
+        "updated":  "2026-12-15T03:55:31Z",
+        "hash":  "8027f3c997a5344605cc00b264845b4e161ffc7123eb67e93d085945aa33106b"
     },
     {
         "file":  "fg5.json",
         "status":  3,
-        "updated":  "2026-12-14T05:06:52Z",
-        "hash":  "8027f3c997a5344605cc00b264845b4e161ffc7123eb67e93d085945aa33106b"
+        "updated":  "2026-12-15T03:55:31Z",
+        "hash":  "bdf7bc9cfa4ea546d87cd86903416ef1bc7c40bd7968d5eee0c0d0be3a479186"
     },
     {
         "file":  "fg6.json",
         "status":  3,
-        "updated":  "2026-12-14T05:06:52Z",
-        "hash":  "bdf7bc9cfa4ea546d87cd86903416ef1bc7c40bd7968d5eee0c0d0be3a479186"
-    },
-    {
-        "file":  "fg7.json",
-        "status":  3,
-        "updated":  "2026-12-14T05:06:52Z",
+        "updated":  "2026-12-15T03:55:31Z",
         "hash":  "e167f85523b9a75fb47601ec105d1f12b2079241f96646a1b6984882bec95412"
-    },
-    {
-        "file":  "fg8.json",
-        "status":  3,
-        "updated":  "2026-12-14T05:06:52Z",
-        "hash":  "ee4a693831570f7365f72fbb3afbaa01613ea79cd05b1777a9fc95cb2e811a9c"
     }
 ]
