@@ -2,37 +2,49 @@
     {
         "file":  "fg1.json",
         "status":  3,
-        "updated":  "2026-12-15T03:55:31Z",
+        "updated":  "2026-12-15T15:55:08Z",
         "hash":  "00661d0a0975788b66bcc42b544966f2a471e32b170bb5c18b908a8c3f7a4aa1"
     },
     {
         "file":  "fg2.json",
         "status":  3,
-        "updated":  "2026-12-15T03:55:31Z",
+        "updated":  "2026-12-15T15:55:08Z",
         "hash":  "066545c03c3aa56b14dd249aa7f53d05335c35d0f9762798bfa61b8b69314ac3"
     },
     {
         "file":  "fg3.json",
         "status":  3,
-        "updated":  "2026-12-15T03:55:31Z",
-        "hash":  "29cdf8f00f0a098bbc2e9e610453e9812ce2d08dec5f2f2ef2acf06356fcdee9"
+        "updated":  "2026-12-15T15:55:08Z",
+        "hash":  "239c66a0ce3aa9bc90e96bee0a4ec1fe5d5185b9a597f2e547091335514bf8d1"
     },
     {
         "file":  "fg4.json",
         "status":  3,
-        "updated":  "2026-12-15T03:55:31Z",
-        "hash":  "8027f3c997a5344605cc00b264845b4e161ffc7123eb67e93d085945aa33106b"
+        "updated":  "2026-12-15T15:55:08Z",
+        "hash":  "29cdf8f00f0a098bbc2e9e610453e9812ce2d08dec5f2f2ef2acf06356fcdee9"
     },
     {
         "file":  "fg5.json",
         "status":  3,
-        "updated":  "2026-12-15T03:55:31Z",
-        "hash":  "bdf7bc9cfa4ea546d87cd86903416ef1bc7c40bd7968d5eee0c0d0be3a479186"
+        "updated":  "2026-12-15T15:55:08Z",
+        "hash":  "8027f3c997a5344605cc00b264845b4e161ffc7123eb67e93d085945aa33106b"
     },
     {
         "file":  "fg6.json",
         "status":  3,
-        "updated":  "2026-12-15T03:55:31Z",
+        "updated":  "2026-12-15T15:55:08Z",
+        "hash":  "bdf7bc9cfa4ea546d87cd86903416ef1bc7c40bd7968d5eee0c0d0be3a479186"
+    },
+    {
+        "file":  "fg7.json",
+        "status":  3,
+        "updated":  "2026-12-15T15:55:08Z",
         "hash":  "e167f85523b9a75fb47601ec105d1f12b2079241f96646a1b6984882bec95412"
+    },
+    {
+        "file":  "fg8.json",
+        "status":  3,
+        "updated":  "2026-12-15T15:55:08Z",
+        "hash":  "fff6a992bb7d276b11ba6c442d04aff46d37587145ffe3032a993b554c514ce7"
     }
 ]
