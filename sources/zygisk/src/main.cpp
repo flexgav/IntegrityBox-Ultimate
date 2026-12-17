@@ -71,13 +71,14 @@ public:
         g_verboseLogs = config_.verbose;
         if (role_ == runtime::Role::App) api_->setOption(zygisk::FORCE_DENYLIST_UNMOUNT);
         const auto compatibility = app_compatibility::inspectPairIP(role_);
-        if (compatibility == app_compatibility::PairIPStatus::Detected) {
-            LOGI("PairIP detected; per-app spoofing skipped process=%s", process_.c_str());
+        if (!app_compatibility::allowsPerAppSpoofing(compatibility)) {
+            if (compatibility == app_compatibility::PairIPStatus::Detected)
+                LOGI("PairIP detected; per-app spoofing skipped process=%s", process_.c_str());
+            else
+                LOGE("PairIP check unavailable; per-app spoofing skipped process=%s", process_.c_str());
             unload();
             return;
         }
-        if (compatibility == app_compatibility::PairIPStatus::Unavailable)
-            LOGE("PairIP check unavailable; per-app spoofing retained process=%s", process_.c_str());
         if (config_.needsDex(role_)) dex_ = std::move(payload.dex);
 
         if (config_.props && (role_ == runtime::Role::DroidGuard || role_ == runtime::Role::App)) {

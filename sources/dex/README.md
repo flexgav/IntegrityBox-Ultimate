@@ -72,12 +72,12 @@ build=0 only if `initAttestation` is absent; old DEX cannot report completion bi
 Use the standalone build kit at the repo root — no Android Studio / Gradle:
 
 ```
-dex-buildkit/build_dex.ps1 -FetchTools
+buildkits/dex/build_dex.ps1 -FetchTools
 ```
 
 It compiles these sources with `javac` and runs **R8** (matching the upstream
-`minifyReleaseWithR8` release pipeline) to produce `dex-buildkit/out/classes.dex`.
-See `dex-buildkit/README.md` for prerequisites and details.
+`minifyReleaseWithR8` release pipeline) to produce `buildkits/dex/out/classes.dex`.
+See `buildkits/dex/README.md` for prerequisites and details.
 
 ## Build environment (record per release)
 

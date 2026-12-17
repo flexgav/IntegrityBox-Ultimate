@@ -27,13 +27,13 @@ private property areas + companion protocol + JNI inject of the spoofing dex).
 Use the standalone build kit at the repo root — no Android Studio / Gradle / SDK needed:
 
 ```
-zygisk-buildkit/build_zygisk.ps1 -FetchTools
+buildkits/zygisk/build_zygisk.ps1 -FetchTools
 ```
 
 It builds arm64-v8a, armeabi-v7a and x86_64 via the NDK + CMake and stages
-them under `zygisk-buildkit/out/`. Build the matching Java payload with
-`dex-buildkit/build_dex.ps1` first; the native kit copies that result.
-See `zygisk-buildkit/README.md` for prerequisites and details.
+them under `buildkits/zygisk/out/`. Build the matching Java payload with
+`buildkits/dex/build_dex.ps1` first; the native kit copies that result.
+See `buildkits/zygisk/README.md` for prerequisites and details.
 
 ## Build environment (record per release)
 

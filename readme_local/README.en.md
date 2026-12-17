@@ -40,7 +40,7 @@
 * 🚫 **Keybox revocation and expiry checks:** keyboxes are matched against Google's certificate revocation list, and certificate dates are checked offline. Each Keybox is tagged **ACTUAL / REVOKED / EXPIRED / UNCHECKED**; revoked and expired keys leave automatic selection. If no usable key is left, the current one stays applied (a revoked key still passes for a few days until GMS syncs the ban) and is replaced as soon as an actual keybox appears. Only the public bulk list is used - downloaded, matched locally, discarded - so your specific key is never sent anywhere and cannot accelerate its own ban.
 * 🧩 **All common attestation backends:** TrickyStore, TrickyStoreOSS, qwq233's TrickyStore, TEESimulator (v1-v3, RS and v4) and OhMyKeymint run through their own drivers. The WebUI shows only the settings the installed backend supports, and switching backends carries the app list, Keybox and patch date over offline.
 * 👥 **Multiple Android users:** Target Box, Spoof Apps and App Data Cleaner work with work profiles, app clones and private spaces - per user or for every user at once.
-* 🧬 **Fingerprint Selector:** a pool of 5 random Pixel models with their real API levels, a **Random Selection** switch or a held model, scheduled updates and manual profile application. Pixel 10 and later are left out of the pool, as they need an RKP-issued keybox.
+* 🧬 **Fingerprint Selector:** the pool contains one Pixel model for each initial API level and separate Canary and Beta profiles for the selected model. **Server pinning** keeps the server-selected model and channel; selecting a profile card switches to manual mode. There is no Pixel-generation or initial-API ceiling.
 * ⚙️ **Hook-free spoofing engine:** system properties are replaced in private copies of the property areas instead of hooking system functions (KOWX712's inject_s architecture). Supports arm64, armeabi-v7a, x86_64 and Android 17.
 * 🎯 **Target Box:** automatic Target List generation from the cloud template, protected Manual mode, JSON import with a change preview, and backups. When the backend supports it, apps get an attestation profile and mode; TEESimulator v4 sets PATCH or GENERATE per app.
 * 🗓️ **Security Patch:** patch date from the Fingerprint profile, a custom date from the date picker, or the firmware's stock patch. In spoof mode the system, vendor and boot levels get the same date in attestation.
@@ -359,11 +359,11 @@ Every item below **deletes the selected prop** from the current Android property
 </details>
 
 ### 🎯 Automatic and Manual Target List Control
-In automatic mode, **Target Box** builds `/data/adb/Box-Brain/target.json` from a managed app list. You can view the current template in the repository:
+In automatic mode, **Target Box** builds `/data/adb/Box-Brain/data/target.json` from a managed app list. You can view the current template in the repository:
 
 [targetList/target.json](https://github.com/flexgav/IntegrityBox-Ultimate/blob/main/targetList/target.json)
 
-The module first tries to fetch the latest list from the repository. If the network is unavailable, it uses the last cached list; if no cache exists yet, it falls back to the bundled list from the module ZIP. The working snapshot is stored as `/data/adb/Box-Brain/target.json`; native backend files are handled only by the backend API.
+The module first tries to fetch the latest list from the repository. If the network is unavailable, it uses the last cached list from `/data/adb/Box-Brain/cache/target.json`; if no cache exists yet, it falls back to the bundled list from the module ZIP. The working snapshot is stored as `/data/adb/Box-Brain/data/target.json`; native backend files are handled only by the backend API.
 
 The automatic list includes:
 

@@ -12,7 +12,7 @@
 #  - CustomProvider: getService is the JCA override.
 #
 # Renaming the package or the kept method signatures REQUIRES a matching change
-# in main.cpp and a zygisk-buildkit rebuild — see sources/dex/README.md.
+# in main.cpp and a buildkits/zygisk rebuild — see sources/dex/README.md.
 
 -keep class es.chiteroman.playintegrityfix.EntryPoint { public <methods>; }
 -keep class es.chiteroman.playintegrityfix.EntryPointVending { public <methods>; }

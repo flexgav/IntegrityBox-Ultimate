@@ -3,8 +3,8 @@
 param([string]$Jdk, [string]$AndroidJar, [string]$R8Jar)
 $ErrorActionPreference = 'Stop'
 $repo = (Resolve-Path (Join-Path $PSScriptRoot '..\..\..')).Path
-if (-not $AndroidJar) { $AndroidJar = Join-Path $repo 'dex-buildkit\tools\android.jar' }
-if (-not $R8Jar) { $R8Jar = Join-Path $repo 'dex-buildkit\tools\r8.jar' }
+if (-not $AndroidJar) { $AndroidJar = Join-Path $repo 'dependencies\toolchains\dex\android.jar' }
+if (-not $R8Jar) { $R8Jar = Join-Path $repo 'dependencies\toolchains\dex\r8.jar' }
 $javac = if ($Jdk) { Join-Path $Jdk 'bin\javac.exe' } else { (Get-Command javac -ErrorAction Stop).Source }
 $java = Join-Path (Split-Path $javac -Parent) 'java.exe'
 $work = Join-Path ([IO.Path]::GetTempPath()) ('ib-hma-model-' + [guid]::NewGuid().ToString('N'))

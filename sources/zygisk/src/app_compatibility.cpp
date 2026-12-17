@@ -31,4 +31,6 @@ PairIPStatus inspectPairIP(runtime::Role role, const char *mapsPath) {
     if (fclose(maps) != 0 && result == PairIPStatus::NotDetected) result = PairIPStatus::Unavailable;
     return result;
 }
+
+bool allowsPerAppSpoofing(PairIPStatus status) { return status == PairIPStatus::NotDetected; }
 } // namespace app_compatibility
