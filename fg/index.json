@@ -2,43 +2,49 @@
     {
         "file":  "fg1.json",
         "status":  3,
-        "updated":  "2026-12-16T15:54:10Z",
+        "updated":  "2026-12-17T03:54:26Z",
         "hash":  "00661d0a0975788b66bcc42b544966f2a471e32b170bb5c18b908a8c3f7a4aa1"
     },
     {
         "file":  "fg2.json",
         "status":  3,
-        "updated":  "2026-12-16T15:54:10Z",
+        "updated":  "2026-12-17T03:54:26Z",
         "hash":  "20de2bee8bb6fa2a1927101f5923e2c38467172e8d9c54a2244ff3db9b5ed8d3"
     },
     {
         "file":  "fg3.json",
         "status":  3,
-        "updated":  "2026-12-16T15:54:10Z",
+        "updated":  "2026-12-17T03:54:26Z",
         "hash":  "239c66a0ce3aa9bc90e96bee0a4ec1fe5d5185b9a597f2e547091335514bf8d1"
     },
     {
         "file":  "fg4.json",
         "status":  3,
-        "updated":  "2026-12-16T15:54:10Z",
+        "updated":  "2026-12-17T03:54:26Z",
         "hash":  "29cdf8f00f0a098bbc2e9e610453e9812ce2d08dec5f2f2ef2acf06356fcdee9"
     },
     {
         "file":  "fg5.json",
         "status":  3,
-        "updated":  "2026-12-16T15:54:10Z",
-        "hash":  "8027f3c997a5344605cc00b264845b4e161ffc7123eb67e93d085945aa33106b"
+        "updated":  "2026-12-17T03:54:26Z",
+        "hash":  "2d9a4f04bb654168f2179e2ff6f56af09e9f7218484367821062c4469893e19d"
     },
     {
         "file":  "fg6.json",
         "status":  3,
-        "updated":  "2026-12-16T15:54:10Z",
-        "hash":  "bdf7bc9cfa4ea546d87cd86903416ef1bc7c40bd7968d5eee0c0d0be3a479186"
+        "updated":  "2026-12-17T03:54:26Z",
+        "hash":  "8027f3c997a5344605cc00b264845b4e161ffc7123eb67e93d085945aa33106b"
     },
     {
         "file":  "fg7.json",
         "status":  3,
-        "updated":  "2026-12-16T15:54:10Z",
+        "updated":  "2026-12-17T03:54:26Z",
+        "hash":  "bdf7bc9cfa4ea546d87cd86903416ef1bc7c40bd7968d5eee0c0d0be3a479186"
+    },
+    {
+        "file":  "fg8.json",
+        "status":  3,
+        "updated":  "2026-12-17T03:54:26Z",
         "hash":  "fff6a992bb7d276b11ba6c442d04aff46d37587145ffe3032a993b554c514ce7"
     }
 ]
